@@ -1,0 +1,5 @@
+diff --git a/app.py b/app.py
++import os
++API_KEY=os.getenv("API_KEY")
+diff --git a/db/migrate.sql b/db/migrate.sql
++ALTER TABLE users ADD COLUMN agent_notes text;
